@@ -1,0 +1,17 @@
+html
+  head
+    title لوحة تحكم السكربات
+    link(rel="stylesheet", href="/style.css")
+  body
+    header لوحة تحكم السكربات
+    .container
+      table
+        tr
+          th رابط الموقع
+          th الحالة
+          th الوقت
+        each log in logs
+          tr
+            td= log.url
+            td(class=`status-${log.status}`)= log.status
+            td= log.time.toLocaleString()
